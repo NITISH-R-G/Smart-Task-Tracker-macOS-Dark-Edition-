@@ -21,9 +21,9 @@ graph TD
     scripts --> scripts_files[Files: 8]
     Root --> Root_files[Root Files: 5]
     Root --> Deps[Dependencies]
-    Deps --> pyyaml[pyyaml]
-    Deps --> requests[requests]
     Deps --> json[json]
+    Deps --> ast[ast]
+    Deps --> pyyaml[pyyaml]
     Deps --> pathlib[pathlib]
     Deps --> os[os]
     Deps --> MoreDeps[... 1 more]
@@ -36,12 +36,12 @@ graph TD
 - Standard libraries/Unknown
 
 **Key Dependencies:**
-- pyyaml
-- requests
 - json
+- ast
+- pyyaml
 - pathlib
 - os
-- ast
+- requests
 
 ## Repository Structure
 
