@@ -91,8 +91,8 @@
       "type": "file"
     },
     {
-      "id": "dep_json",
-      "label": "json",
+      "id": "dep_pathlib",
+      "label": "pathlib",
       "type": "dependency"
     },
     {
@@ -101,18 +101,18 @@
       "type": "dependency"
     },
     {
-      "id": "dep_pyyaml",
-      "label": "pyyaml",
-      "type": "dependency"
-    },
-    {
-      "id": "dep_pathlib",
-      "label": "pathlib",
-      "type": "dependency"
-    },
-    {
       "id": "dep_os",
       "label": "os",
+      "type": "dependency"
+    },
+    {
+      "id": "dep_json",
+      "label": "json",
+      "type": "dependency"
+    },
+    {
+      "id": "dep_pyyaml",
+      "label": "pyyaml",
       "type": "dependency"
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "source": "Repository",
-      "target": "dep_json",
+      "target": "dep_pathlib",
       "relationship": "depends_on"
     },
     {
@@ -219,17 +219,17 @@
     },
     {
       "source": "Repository",
-      "target": "dep_pyyaml",
-      "relationship": "depends_on"
-    },
-    {
-      "source": "Repository",
-      "target": "dep_pathlib",
-      "relationship": "depends_on"
-    },
-    {
-      "source": "Repository",
       "target": "dep_os",
+      "relationship": "depends_on"
+    },
+    {
+      "source": "Repository",
+      "target": "dep_json",
+      "relationship": "depends_on"
+    },
+    {
+      "source": "Repository",
+      "target": "dep_pyyaml",
       "relationship": "depends_on"
     },
     {

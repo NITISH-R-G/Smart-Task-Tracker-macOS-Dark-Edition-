@@ -21,11 +21,11 @@
     "scripts/diagrams/interactive_architecture.html"
   ],
   "dependencies": [
-    "json",
-    "ast",
-    "pyyaml",
     "pathlib",
+    "ast",
     "os",
+    "json",
+    "pyyaml",
     "requests"
   ],
   "frameworks": []
