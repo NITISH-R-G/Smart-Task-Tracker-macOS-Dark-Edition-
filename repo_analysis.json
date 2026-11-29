@@ -1,32 +1,32 @@
 {
   "directories": [
     "scripts",
-    "scripts/automation",
     "scripts/ai-agent",
+    "scripts/automation",
     "scripts/diagrams"
   ],
   "files": [
-    "index.html",
     "requirements.txt",
     "repo_analysis.json",
-    "README.md",
+    "index.html",
     "ai_summary.md",
-    "scripts/automation/repo_analyzer.py",
-    "scripts/automation/readme_generator.py",
-    "scripts/automation/diagram_generator.py",
-    "scripts/automation/knowledge_graph.py",
+    "README.md",
     "scripts/ai-agent/doc_agent.py",
-    "scripts/diagrams/architecture.mermaid",
+    "scripts/automation/readme_generator.py",
+    "scripts/automation/knowledge_graph.py",
+    "scripts/automation/repo_analyzer.py",
+    "scripts/automation/diagram_generator.py",
+    "scripts/diagrams/interactive_architecture.html",
     "scripts/diagrams/knowledge_graph.json",
-    "scripts/diagrams/interactive_architecture.html"
+    "scripts/diagrams/architecture.mermaid"
   ],
   "dependencies": [
-    "pathlib",
     "ast",
+    "pathlib",
     "os",
-    "json",
+    "requests",
     "pyyaml",
-    "requests"
+    "json"
   ],
   "frameworks": []
 }
