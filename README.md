@@ -22,10 +22,10 @@ graph TD
     Root --> Root_files[Root Files: 5]
     Root --> Deps[Dependencies]
     Deps --> ast[ast]
-    Deps --> pathlib[pathlib]
-    Deps --> os[os]
     Deps --> requests[requests]
-    Deps --> pyyaml[pyyaml]
+    Deps --> os[os]
+    Deps --> json[json]
+    Deps --> pathlib[pathlib]
     Deps --> MoreDeps[... 1 more]
 
 ```
@@ -37,11 +37,11 @@ graph TD
 
 **Key Dependencies:**
 - ast
-- pathlib
-- os
 - requests
-- pyyaml
+- os
 - json
+- pathlib
+- pyyaml
 
 ## Repository Structure
 

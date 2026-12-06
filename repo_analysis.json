@@ -22,11 +22,11 @@
   ],
   "dependencies": [
     "ast",
-    "pathlib",
-    "os",
     "requests",
-    "pyyaml",
-    "json"
+    "os",
+    "json",
+    "pathlib",
+    "pyyaml"
   ],
   "frameworks": []
 }
